@@ -1,6 +1,7 @@
-\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:101D35,35:145DA0,70:0C91A3,100:20BFA9&height=230&section=header&text=ABHISHEK%20SUVARNA&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=ACADEMIA%20%7C%20FINANCE%20%7C%20ANALYTICS%20%7C%20INNOVATION&descSize=16&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:101D35,35:145DA0,70:0C91A3,100:20BFA9\&height=230\&section=header\&text=ABHISHEK%20SUVARNA\&fontSize=44\&fontColor=FFFFFF\&fontAlignY=38\&desc=ACADEMIA%20%7C%20FINANCE%20%7C%20ANALYTICS%20%7C%20INNOVATION\&descSize=16\&descAlignY=60\&animation=fadeIn)" width="100%"/>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101D35,35:145DA0,70:0C91A3,100:20BFA9&height=230&section=header&text=ABHISHEK%20SUVARNA&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=ACADEMIA%20%7C%20FINANCE%20%7C%20ANALYTICS%20%7C%20INNOVATION&descSize=16&descAlignY=60&animation=fadeIn" width="100%"/>
 
 ### Deputy Registrar (Evaluation) · Placement Officer · Assistant Professor
 
@@ -8,14 +9,14 @@
 
 *Academic Leadership • Business Analytics • Digital Transformation*
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/ACADEMIA-102A43?style=for-the-badge&labelColor=102A43](https://img.shields.io/badge/ACADEMIA-102A43?style=for-the-badge\&labelColor=102A43)"/>
-\<img src="[https://img.shields.io/badge/FINANCE-176B87?style=for-the-badge](https://img.shields.io/badge/FINANCE-176B87?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/ANALYTICS-168A83?style=for-the-badge](https://img.shields.io/badge/ANALYTICS-168A83?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/INNOVATION-7653A6?style=for-the-badge](https://img.shields.io/badge/INNOVATION-7653A6?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/ACADEMIA-102A43?style=for-the-badge&labelColor=102A43"/>
+<img src="https://img.shields.io/badge/FINANCE-176B87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ANALYTICS-168A83?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/INNOVATION-7653A6?style=for-the-badge"/>
 
-\</div>
+</div>
 
 ---
 
@@ -29,20 +30,20 @@ Currently serving as Deputy Registrar (Evaluation), Placement Officer and Assist
 
 My professional approach focuses on applying academic knowledge, analytical thinking and digital solutions to improve organisational processes, support informed decisions and create meaningful educational experiences.
 
-\<div align="center">
+<div align="center">
 
-|    🎓 Academic Background    | 💼 Professional Experience | 🚀 Professional Interests |
-| :--------------------------: | :------------------------: | :-----------------------: |
-| M.Com – Financial Management |          10 Years          |   Analytics & Innovation  |
-|       Ph.D. Registered       |      Higher Education      |   Digital Transformation  |
+| 🎓 Academic Background | 💼 Professional Experience | 🚀 Professional Interests |
+|:---:|:---:|:---:|
+| M.Com – Financial Management | 10 Years | Analytics & Innovation |
+| Ph.D. Registered | Higher Education | Digital Transformation |
 
-\</div>
+</div>
 
 ## 🎯 Areas of Expertise
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 💰 Finance & Commerce
 
@@ -52,8 +53,8 @@ My professional approach focuses on applying academic knowledge, analytical thin
 - Consumer Behaviour
 - Financial Decision-Making
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 📊 Business & Data Analytics
 
@@ -63,7 +64,10 @@ My professional approach focuses on applying academic knowledge, analytical thin
 - Business Intelligence
 - Data-Driven Decision-Making
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎓 Academic Administration
 
@@ -73,7 +77,8 @@ My professional approach focuses on applying academic knowledge, analytical thin
 - Institutional Quality Assurance
 - E-Governance
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🌐 Digital Transformation
 
@@ -83,23 +88,34 @@ My professional approach focuses on applying academic knowledge, analytical thin
 - Institutional Innovation
 - Digital Marketing
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ## 🧰 Tools & Professional Platforms
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge\&logo=google\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/VOSviewer-Bibliometrics-176B87?style=for-the-badge](https://img.shields.io/badge/VOSviewer-Bibliometrics-176B87?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Rayyan-Systematic_Review-168A83?style=for-the-badge](https://img.shields.io/badge/Rayyan-Systematic_Review-168A83?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Mendeley-Reference_Management-7653A6?style=for-the-badge](https://img.shields.io/badge/Mendeley-Reference_Management-7653A6?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/ERP-Administration-176B87?style=for-the-badge](https://img.shields.io/badge/ERP-Administration-176B87?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/LMS-Digital_Learning-168A83?style=for-the-badge](https://img.shields.io/badge/LMS-Digital_Learning-168A83?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/VOSviewer-Bibliometrics-176B87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Rayyan-Systematic_Review-168A83?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Mendeley-Reference_Management-7653A6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/ERP-Administration-176B87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LMS-Digital_Learning-168A83?style=for-the-badge"/>
 
-\</div>
+</div>
 
 ## 💻 Featured Projects
 
 *Practical work, analytical models and digital solutions.*
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<h3>💰 Financial Management\</h3>
+<h3>💰 Financial Management</h3>
 
 **Focus:** Financial analysis and business decision-making.
 
@@ -109,11 +125,12 @@ My professional approach focuses on applying academic knowledge, analytical thin
 - Excel financial models
 - Financial dashboards
 
-\<a href="[https://github.com/abhisheksuvarna4-ai/financial-management](https://github.com/abhisheksuvarna4-ai/financial-management)">\<strong>Explore Project →\</strong>\</a>
+<a href="https://github.com/abhisheksuvarna4-ai/financial-management"><strong>Explore Project →</strong></a>
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-\<h3>📊 Business & Data Analytics\</h3>
+<h3>📊 Business & Data Analytics</h3>
 
 **Focus:** Business intelligence and data-driven insights.
 
@@ -123,11 +140,14 @@ My professional approach focuses on applying academic knowledge, analytical thin
 - Customer analytics
 - Business dashboards
 
-\<a href="[https://github.com/abhisheksuvarna4-ai/business-data-analytics](https://github.com/abhisheksuvarna4-ai/business-data-analytics)">\<strong>Explore Project →\</strong>\</a>
+<a href="https://github.com/abhisheksuvarna4-ai/business-data-analytics"><strong>Explore Project →</strong></a>
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\<h3>🎓 Academic Management Systems\</h3>
+<h3>🎓 Academic Management Systems</h3>
 
 **Focus:** Digital solutions for higher education.
 
@@ -137,11 +157,12 @@ My professional approach focuses on applying academic knowledge, analytical thin
 - Academic administration
 - E-governance concepts
 
-\<a href="[https://github.com/abhisheksuvarna4-ai/academic-management-systems](https://github.com/abhisheksuvarna4-ai/academic-management-systems)">\<strong>Explore Project →\</strong>\</a>
+<a href="https://github.com/abhisheksuvarna4-ai/academic-management-systems"><strong>Explore Project →</strong></a>
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-\<h3>🚀 Future Projects\</h3>
+<h3>🚀 Future Projects</h3>
 
 **Focus:** Institutional technology and innovation.
 
@@ -153,7 +174,9 @@ My professional approach focuses on applying academic knowledge, analytical thin
 
 *More projects coming soon.*
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ## 🔬 Research Interests
 
@@ -171,15 +194,15 @@ My research interests focus on the relationship between management, technology, 
 
 My academic and administrative contributions include:
 
-| Area                      | Responsibility                               |
-| ------------------------- | -------------------------------------------- |
-| Academic Administration   | Deputy Registrar (Evaluation)                |
-| Student Development       | Placement Officer                            |
-| Innovation                | Institution's Innovation Council – Convener  |
-| Digital Administration    | ERP Administration and E-Governance          |
-| Quality Assurance         | NAAC Criterion 6 and AQAR activities         |
-| Academic Technology       | UUCMS Nodal Officer                          |
-| Digital Learning          | ICT Academy and SWAYAM initiatives           |
+| Area | Responsibility |
+|---|---|
+| Academic Administration | Deputy Registrar (Evaluation) |
+| Student Development | Placement Officer |
+| Innovation | Institution's Innovation Council – Convener |
+| Digital Administration | ERP Administration and E-Governance |
+| Quality Assurance | NAAC Criterion 6 and AQAR activities |
+| Academic Technology | UUCMS Nodal Officer |
+| Digital Learning | ICT Academy and SWAYAM initiatives |
 | Institutional Development | Quality assurance and innovation initiatives |
 
 ## 🌱 Currently Exploring
@@ -193,14 +216,14 @@ My academic and administrative contributions include:
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## CONNECT · LEARN · ANALYSE · INNOVATE
 
 *Turning academic knowledge into practical solutions.*
 
-\<br/>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:20BFA9,35:0C91A3,70:145DA0,100:101D35&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:20BFA9,35:0C91A3,70:145DA0,100:101D35\&height=130\&section=footer)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:20BFA9,35:0C91A3,70:145DA0,100:101D35&height=130&section=footer" width="100%"/>
 
-\</div>
+</div>
